@@ -1,0 +1,27 @@
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+secrets*.json
+opencode.json
+opencode.jsonc
+.mcp.json
+.npmrc
+
+# Dependências, cache e arquivos gerados
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.log
+
+# Arquivos locais do sistema/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
