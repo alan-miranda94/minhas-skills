@@ -1,0 +1,17 @@
+{
+ "voice_id": "WyzTj65NSz92bnzw2cjI",
+ "model_id": "eleven_multilingual_v2",
+ "voice_settings": {
+  "stability": 0.7,
+  "similarity_boost": 1,
+  "use_speaker_boost": true,
+  "style": 0,
+  "speed": 1.05
+ },
+ "lines": [
+  {
+   "id": "narracao-02-v2",
+   "text": "Olha, eu concordo em parte. Porque o vendedor não vai sumir, não. Ela mesma falou: vai ficar o vendedor de alta performance. E sabe o que esse cara faz? Ele usa IA no WhatsApp dele. A IA atende primeiro, vê quem é o cliente e separa quem tá só dando uma olhada de quem quer comprar mesmo. E aí o vendedor fica orientando a IA, tipo: responde ele assim, oferece isso aqui pra ele. E isso já acontece, tá? Tem vendedor que deixa a IA fazer essa triagem toda e só entra na hora H, pra fechar a venda. Então o vendedor não acaba, não. Ele só passa a mandar na IA. Então me conta: você já é um vendedor de alta performance? Como você tá usando IA pra acelerar as suas vendas? Escreve aqui nos comentários."
+  }
+ ]
+}

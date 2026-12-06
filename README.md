@@ -23,6 +23,7 @@ Coleção privada de skills de David Miranda para estratégia de vendas no perp�
 | [vtsd-picos](skills/vtsd-picos/SKILL.md) | Promoções, eventos e picos de vendas |
 | [shorts-magneticos](skills/shorts-magneticos/SKILL.md) | Roteiros de vídeos curtos para YouTube |
 | [roteiros-magneticos-longos](skills/roteiros-magneticos-longos/SKILL.md) | Roteiros de vídeos longos para YouTube |
+| [corte-narrado](skills/corte-narrado/SKILL.md) | Reel de corte de podcast + opinião narrada na voz clonada (ElevenLabs + Remotion) |
 
 Cada pasta em `skills/` contém uma skill independente com seu `SKILL.md`. A skill de precificação também inclui [preco.py](skills/vtsd-precificacao/preco.py), uma calculadora em Python que usa somente a biblioteca padrão.
 
@@ -65,3 +66,12 @@ Importação inicial em **24/11/2026**, a partir de `.opencode/skills/` da centr
 **Limitações:** não foram executados fluxos de geração de conteúdo nem testes de comportamento das skills em assistentes. Não houve instalação, sincronização com outros projetos ou concessão de acesso a colaboradores.
 
 **Próximo passo:** manter novas revisões neste acervo e decidir, caso necessário, quais projetos devem receber cada atualização. Não há sincronização ou publicação pública autorizada.
+
+## Atualização — 06/12/2026: skill `corte-narrado`
+
+**Decisão de David:** salvar o formato do vídeo 02 do Instagram (corte de podcast num player + opinião narrada na voz clonada da ElevenLabs + CTA de comentário) e versioná-lo neste acervo.
+
+- Origem: `.agents/skills/corte-narrado/` da central (cópia idêntica; a central continua sendo a instalação usada pelos agentes, com junção em `.claude/skills`).
+- Conteúdo: `SKILL.md`, `scripts/acelerar_voz.py`, `scripts/palavras_whisper.py` e `referencia/` (código Remotion do vídeo e da capa do 02, pedido de voz e `package.json`). Sem vídeos, imagens, `.env` ou credenciais; o `voice_id` da voz clonada aparece como identificador, não é segredo.
+- Verificações: frontmatter conferido; `acelerar_voz.py` testado na narração do vídeo 02 (tempos idênticos aos usados no render aprovado); busca por padrões de credenciais sem ocorrências. `palavras_whisper.py` não foi executado nesta cópia.
+- Limitação: o código de referência aponta para caminhos do projeto `MEU_INSTAGRAM/cortes/02/` e depende do `node_modules` do `v2-prototipo` via junção.
