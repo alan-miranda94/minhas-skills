@@ -24,6 +24,7 @@ Coleção privada de skills de David Miranda para estratégia de vendas no perp�
 | [shorts-magneticos](skills/shorts-magneticos/SKILL.md) | Roteiros de vídeos curtos para YouTube |
 | [roteiros-magneticos-longos](skills/roteiros-magneticos-longos/SKILL.md) | Roteiros de vídeos longos para YouTube |
 | [corte-narrado](skills/corte-narrado/SKILL.md) | Reel de corte de podcast + opinião narrada na voz clonada (ElevenLabs + Remotion) |
+| [instagram-download](skills/instagram-download/SKILL.md) | Download de reels, vídeos, fotos e carrosséis do Instagram com o método do cobalt.tools ([ig_download.py](skills/instagram-download/scripts/ig_download.py)) |
 | [yt-dlp](skills/yt-dlp/SKILL.md) | Download de vídeos, áudios, legendas, thumbnails e metadados do YouTube e +1000 sites com o yt-dlp |
 
 Cada pasta em `skills/` contém uma skill independente com seu `SKILL.md`. A skill de precificação também inclui [preco.py](skills/vtsd-precificacao/preco.py), uma calculadora em Python que usa somente a biblioteca padrão.
@@ -76,6 +77,17 @@ Importação inicial em **24/11/2026**, a partir de `.opencode/skills/` da centr
 - Conteúdo: `SKILL.md`, `scripts/acelerar_voz.py`, `scripts/palavras_whisper.py` e `referencia/` (código Remotion do vídeo e da capa do 02, pedido de voz e `package.json`). Sem vídeos, imagens, `.env` ou credenciais; o `voice_id` da voz clonada aparece como identificador, não é segredo.
 - Verificações: frontmatter conferido; `acelerar_voz.py` testado na narração do vídeo 02 (tempos idênticos aos usados no render aprovado); busca por padrões de credenciais sem ocorrências. `palavras_whisper.py` não foi executado nesta cópia.
 - Limitação: o código de referência aponta para caminhos do projeto `MEU_INSTAGRAM/cortes/02/` e depende do `node_modules` do `v2-prototipo` via junção.
+
+## instagram-download — 08/12/2026
+
+**Pedido de David:** analisar como o cobalt.tools baixa vídeos do Instagram e transformar o método em skill.
+
+- **Entrega:** `skills/instagram-download/SKILL.md` e `scripts/ig_download.py`. O script usa só a biblioteca padrão do Python e reimplementa a cadeia do cobalt (`api/src/processing/services/instagram.js`, branch `main` lida em 08/12/2026): API mobile (oembed → media info), página embed e GraphQL `doc_id 8845758582119845`. Tem fallback opcional para uma instância própria do cobalt (`--cobalt`) e para o yt-dlp (`--ytdlp`).
+- **Instalação:** cópia em `~/.claude/skills/instagram-download/`.
+- **Verificações:** testado sem cookies em posts públicos. O vídeo único (`p/aye83DjauH`) e o carrossel de 3 vídeos (`p/BQ0eAlwhDrw`) funcionaram via embed. O download real gerou MP4 H.264 640×640. A API mobile anônima respondeu 403 e o GraphQL anônimo respondeu 401.
+- **Não testado:** cookies, stories, links `/share/`, instância Docker do cobalt e fallback do yt-dlp.
+- **Limitação:** a instância pública `api.cobalt.tools` exige Turnstile/JWT e não deve ser automatizada sem permissão.
+- **Próximo passo:** testar com `--cookies` num reel recente para confirmar a resolução máxima pela API mobile autenticada.
 
 ## yt-dlp — 18/12/2026
 
