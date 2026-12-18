@@ -2,7 +2,7 @@
 
 ## Escopo
 
-Acervo privado das 8 skills VTSD, `shorts-magneticos`, `roteiros-magneticos-longos` e `corte-narrado` (06/12/2026), criado por solicitação de David em 24/11/2026. Responder em português brasileiro.
+Acervo privado das 8 skills VTSD, `shorts-magneticos`, `roteiros-magneticos-longos`, `corte-narrado` (06/12/2026) e `yt-dlp` (18/12/2026), criado por solicitação de David em 24/11/2026. Responder em português brasileiro.
 
 ## Regras
 

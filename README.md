@@ -24,6 +24,7 @@ Coleção privada de skills de David Miranda para estratégia de vendas no perp�
 | [shorts-magneticos](skills/shorts-magneticos/SKILL.md) | Roteiros de vídeos curtos para YouTube |
 | [roteiros-magneticos-longos](skills/roteiros-magneticos-longos/SKILL.md) | Roteiros de vídeos longos para YouTube |
 | [corte-narrado](skills/corte-narrado/SKILL.md) | Reel de corte de podcast + opinião narrada na voz clonada (ElevenLabs + Remotion) |
+| [yt-dlp](skills/yt-dlp/SKILL.md) | Download de vídeos, áudios, legendas, thumbnails e metadados do YouTube e +1000 sites com o yt-dlp |
 
 Cada pasta em `skills/` contém uma skill independente com seu `SKILL.md`. A skill de precificação também inclui [preco.py](skills/vtsd-precificacao/preco.py), uma calculadora em Python que usa somente a biblioteca padrão.
 
@@ -75,3 +76,12 @@ Importação inicial em **24/11/2026**, a partir de `.opencode/skills/` da centr
 - Conteúdo: `SKILL.md`, `scripts/acelerar_voz.py`, `scripts/palavras_whisper.py` e `referencia/` (código Remotion do vídeo e da capa do 02, pedido de voz e `package.json`). Sem vídeos, imagens, `.env` ou credenciais; o `voice_id` da voz clonada aparece como identificador, não é segredo.
 - Verificações: frontmatter conferido; `acelerar_voz.py` testado na narração do vídeo 02 (tempos idênticos aos usados no render aprovado); busca por padrões de credenciais sem ocorrências. `palavras_whisper.py` não foi executado nesta cópia.
 - Limitação: o código de referência aponta para caminhos do projeto `MEU_INSTAGRAM/cortes/02/` e depende do `node_modules` do `v2-prototipo` via junção.
+
+## yt-dlp — 18/12/2026
+
+**Pedido de David:** colocar a skill de download do YouTube neste acervo.
+
+- **Origem:** `~/.claude/skills/yt-dlp/SKILL.md` (cópia idêntica; a instalação em `~/.claude/skills/` continua sendo a usada pelos agentes).
+- **Conteúdo:** apenas `SKILL.md` (regras e receitas de comando). Sem scripts, credenciais ou `.env`.
+- **Verificações:** frontmatter (`name`, `description`) conferido; busca por padrões de credenciais sem ocorrências.
+- **Limitação:** a skill pressupõe `yt-dlp` instalado via pip e FFmpeg em `C:fmpegfmpeg.exe`; nenhum download foi executado nesta cópia.
