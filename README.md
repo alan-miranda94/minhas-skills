@@ -84,4 +84,4 @@ Importação inicial em **24/11/2026**, a partir de `.opencode/skills/` da centr
 - **Origem:** `~/.claude/skills/yt-dlp/SKILL.md` (cópia idêntica; a instalação em `~/.claude/skills/` continua sendo a usada pelos agentes).
 - **Conteúdo:** apenas `SKILL.md` (regras e receitas de comando). Sem scripts, credenciais ou `.env`.
 - **Verificações:** frontmatter (`name`, `description`) conferido; busca por padrões de credenciais sem ocorrências.
-- **Limitação:** a skill pressupõe `yt-dlp` instalado via pip e FFmpeg em `C:fmpegfmpeg.exe`; nenhum download foi executado nesta cópia.
+- **Limitação:** a skill pressupõe `yt-dlp` instalado via pip e FFmpeg em `C:\ffmpeg\ffmpeg.exe`; nenhum download foi executado nesta cópia.
